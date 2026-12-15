@@ -1,5 +1,27 @@
 ## 🗓️ Reporte diario (bitácora)
 
+### 📅 2026-12-15 — Revisión diaria de Vibe: sin cambios en el día
+
+**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([4170677 — docs(qa): reporte diario 2026-12-14](https://github.com/angel123297/palacio-del-mar/commit/4170677c4b88411f763b37e3e31159ac8f78a9b2), 14 dic 14:54 UTC, solo documentación). La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 32 días.
+
+**Pull requests abiertos (sin cambios):**
+- [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
+- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
+
+**Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
+
+**Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
+
+**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
+
+**Riesgos / problemas detectados (persisten):**
+- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
+- ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
+- ⚠️ **Estancamiento:** 32 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
+- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
+- ⚠️ Orquestación de túnel ngrok (commit ecb6c51): verificar que sea efímero y autenticado.
+
+
 ### 📅 2026-12-14 — Revisión diaria de Vibe: sin cambios en el día
 
 **Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** Ningún commit en la ventana de 24h (el último es el propio reporte de QA de ayer, [b39470f — docs(qa): reporte diario 2026-12-13](https://github.com/angel123297/palacio-del-mar/commit/b39470f09d3049900ff0631001b4a781793b3150), 13 dic 14:39 UTC, solo documentación). La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 31 días.
@@ -16,7 +38,8 @@
 
 **Riesgos / problemas detectados (persisten):**
 - ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
-- ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
+- ⚠️ **Sin CI observable:** no hay corridas de tests verificables en
+ GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
 - ⚠️ **Estancamiento:** 31 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
 - ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
 - ⚠️ Orquestación de túnel ngrok (commit ecb6c51): verificar que sea efímero y autenticado.
@@ -33,7 +56,8 @@
 
 **Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
 
-**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
+**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activo
+s. Sin fallos nuevos detectados en la revisión.
 
 **Riesgos / problemas detectados (persisten):**
 - ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
@@ -56,7 +80,8 @@
 
 **Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
 
-**Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
+**Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 
+16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
 
 **Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
 
@@ -74,7 +99,8 @@
 
 **Pull requests abiertos (sin cambios):**
 - [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
-- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
+- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/pa
+lacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
 
 **Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
 
@@ -91,7 +117,8 @@
 
 ### 📅 2026-12-10 — Revisión diaria de Vibe: sin cambios en el día
 
-**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([1d3825d — docs(qa): reporte diario 2026-12-09](https://github.com/angel123297/palacio-del-mar/commit/1d3825d0d332daa9fd17918196dc8d171e382538), 9 dic 14:42 UTC), solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 27 días.
+**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([1d3825d — docs(qa): reporte diario 2026-12-09](https://github.com/angel123297/palacio-del-mar/commit/1d3825d0d332daa9fd17918196dc8d171e382538), 9 dic 14:42 UTC), solo documentación. La rama de trabajo no registra actividad de los agen
+tes (Antigravity/Jules); el estancamiento funcional acumula 27 días.
 
 **Pull requests abiertos (sin cambios):**
 - [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
@@ -113,7 +140,8 @@ a de 594 tests verdes no ha sido confirmada por Vibe.
 
 ### 📅 2026-12-09 — Revisión diaria de Vibe: sin cambios en el día
 
-**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([8de5d98 — docs(qa): reporte diario 2026-12-08](https://github.com/angel123297/palacio-del-mar/commit/8de5d9825309f3bd52d8d4598afc2a5fb827e9d3), 8 dic 14:53 UTC), solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 26 días.
+**Commits de las últimas 24h (ra
+ma `plan/marketplace-webhooks`):** **sin cambios en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([8de5d98 — docs(qa): reporte diario 2026-12-08](https://github.com/angel123297/palacio-del-mar/commit/8de5d9825309f3bd52d8d4598afc2a5fb827e9d3), 8 dic 14:53 UTC), solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 26 días.
 
 **Pull requests abiertos (sin cambios):**
 - [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
@@ -130,7 +158,8 @@ n la revisión.
 - ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
 - ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra
  de 594 tests verdes no ha sido confirmada por Vibe.
-- ⚠️ **Estancamiento:** 26 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
+- ⚠️ **Estancamiento:** 26 días sin commits funcionales en la rama de trabajo
+; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
 - ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
 - ⚠️ Orquestación de túnel ngrok (commit ecb6c51): verificar que sea efímero y autenticado.
 
@@ -151,7 +180,8 @@ n la revisión.
  la revisión.
 
 **Riesgos / problemas detectados (persisten):**
-- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
+- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28)
+ siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
 - ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
 - ⚠️ **Estancamiento:** 25 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
 - ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
@@ -171,7 +201,8 @@ cto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin d
 **Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com
 /angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
 
-**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
+**Tests esperados en verde:** sin corridas nu
+evas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
 
 **Riesgos / problemas detectados (persisten):**
 - ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
@@ -191,7 +222,8 @@ ento funcional acumula 23 días.
 - [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proy
 ecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
 
-**Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
+**Fase en curso:** Fas
+e 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
 
 **Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
 
@@ -212,7 +244,8 @@ s detectados en la revisión.
 estancamiento funcional acumula 22 días.
 
 **Pull requests abiertos (sin cambios):**
-- [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
+- [#25 — Add System Audit Report](http
+s://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
 - [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
 
 **Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
@@ -234,7 +267,8 @@ e la Fase 5 con los agentes y cerrar los PRs #25 y #23.
 ### 📅 2026-12-04 — Revisión diaria de Vibe: sin cambios en el día
 
 **Commits de las últimas 24h (rama `plan/marketplace-webhoo
-ks`):** **sin cambios funcionales en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([90ff0c0 — docs(qa): reporte diario 2026-12-03](https://github.com/angel123297/palacio-del-mar/commit/90ff0c0e6142c2d05aa5919a47a8f99db9da5a5b), 3 dic 14:14 UTC), solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 21 días.
+ks`):** **sin cambios funcionales en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([90ff0c
+0 — docs(qa): reporte diario 2026-12-03](https://github.com/angel123297/palacio-del-mar/commit/90ff0c0e6142c2d05aa5919a47a8f99db9da5a5b), 3 dic 14:14 UTC), solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 21 días.
 
 **Pull requests abiertos (sin cambios):**
 - [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
@@ -253,7 +287,8 @@ o documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin c
 - ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
 - ⚠️ **Estancamiento:** 21 días sin commits funcionales en la rama de trabajo; retomar la eje
 cución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
-- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
+- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confi
+rmar: PDM-04, PDM-05, PDM-07, PDM-08.
 - ⚠️ Orquestación de túnel ngrok (commit ecb6c51): verificar que sea efímero y autenticado.
 
 ### 📅 2026-12-03 — Revisión diaria de Vibe: sin cambios en el día
@@ -274,7 +309,8 @@ e mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 59
 
 **Riesgos / problemas detectados (persisten):**
 - ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) sigu
-en solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
+en solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respa
+lden en la rama de trabajo.
 - ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
 - ⚠️ **Estancamiento:** 20 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
 - ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
@@ -295,7 +331,8 @@ an/marketplace-webhooks`):** **sin cambios funcionales en el día.** El único c
 **Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
 
 **Tests esperados en verde:** sin corridas nuevas h
-oy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
+oy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, ci
+fra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
 
 **Riesgos / problemas detectados (persisten):**
 - ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
@@ -317,7 +354,8 @@ La rama de trabajo no registra actividad funcional de los agentes (Antigravity/J
 **Pull requests abiertos (sin cambios):**
 - [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
 - [#23 — Cleanup unused front
-end code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
+end code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angula
+r-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
 
 **Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
 
@@ -326,107 +364,6 @@ end code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/2
 **Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por 
 agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
 
-**Riesgos / problemas detectados (persisten):**
-- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden en la rama de trabajo.
-- ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
-- ⚠️ **Estancamiento:** 18 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
-- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
-- ⚠️ Orquestación de túnel ngrok (commit ecb6c51): verificar que sea efímero y autenticado.
-
-### 📅 2026-11-30 — Revisión 
-diaria de Vibe: sin cambios en el día
-
-**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios funcionales en el día.** El único commit en la ventana es el propio reporte de QA de ayer ([352fef3 — docs(qa): reporte diario 2026-11-29](https://github.com/angel123297/palacio-del-mar/commit/352fef379e2774f824956f1d7c2e31a5a4912337), 29 nov 14:47 UTC)
-, solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 17 días.
-
-**Pull requests abiertos (sin cambios):**
-- [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
-- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
-
-**Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
-
-**Bugs PDM-01/02/0
-3 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
-
-**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
-
-**Riesgos / problemas detectados (persisten):**
-- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo documentados en `AUDITORIA_APP.md` / `INFORME_DEBUGGING_Y_AUDITORIA.txt` sin commits de código que los respalden.
-- ⚠️ **Sin CI observable:** no hay corridas de tests verificables en GitHub; la cifra de 594 tests verdes no ha sido confirmada por Vibe.
-- ⚠️ **Estancam
-iento:** 17 días sin commits funcionales en la rama de trabajo; retomar la ejecución de la Fase 5 con los agentes y cerrar los PRs #25 y #23.
-
-### 📅 2026-11-29 — Revisión diaria de Vibe: sin cambios en el día
-
-**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios funcionales en el día.** El único commit en la ventana es el propio reporte de QA d
-e ayer ([6dd5069 — docs(qa): reporte diario 2026-11-28](https://github.com/angel123297/palacio-del-mar/commit/6dd50695157a70fddea6bfdabf1b510905ffbfc6), 28 nov 14:40 UTC), solo documentación. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 16 días.
-
-**Pull requests abiertos (sin cambios):**
-- [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
-- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisi
-ón explícita).
-
-**Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
-
-**Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
-
-**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
-
-**Riesgos / problemas detectados (persisten):**
-- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo en `proyecto-angular-java` y no fueron re-sincronizados hacia `plan/marketplace-webhooks`; la ra
-ma de trabajo lleva 16 días estancada y diverge de la rama original.
-- ⚠️ Conteo de tests (594/594) sin verificación contra el pipeline `.github/workflows/ci.yml`.
-- ⚠️ PRs draft antiguos (#25, #23) acumulan polvo; decidir cerrar o re-basificar.
-- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
-- ⚠️ Orquestación de túnel ngrok (com
-mit ecb6c51): verificar que sea efímero y autenticado.
-
-
-### 📅 2026-11-28 — Revisión diaria de Vibe: sin cambios en el día
-
-**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** Ningún commit (ni funcional ni de documentación) en la ventana de 24h; el último commit de la rama sigue siendo el reporte de QA de ayer ([aff74d2 — docs(qa): reporte diario 2026-11-27](https://github.com/angel123297/palacio-del-mar/commit/aff74d254854d881beacc1092f7bc9a25ec8a02d), 27 nov 14:48 UTC). La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 15 días.
-
-**Pull requests abiertos (sin cambios):**
-- [#25 — Add System Audit Report](https://github.c
-om/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
-- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
-
-**Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
-
-**Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
-
-**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin veri
-ficar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
-
-**Riesgos / problemas detectados (persisten):**
-- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo en `proyecto-angular-java` y no fueron re-sincronizados hacia `plan/marketplace-webhooks`; la rama de trabajo lleva 15 días estancada y diverge
- de la rama original.
-- ⚠️ Conteo de tests (594/594) sin verificación contra el pipeline `.github/workflows/ci.yml`.
-- ⚠️ PRs draft antiguos (#25, #23) acumulan polvo; decidir cerrar o re-basificar.
-- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM-07, PDM-08.
-- ⚠️ Orquestación de túnel ngrok (commit ecb6c51): verificar que sea efímero y autenticado.
-
-### 📅 2026-11-27 — Revisión diaria de Vibe: sin cambios en el día
-
-**Commits de las últimas 24h (rama `plan/marketplace-webhooks`):** **sin cambios en el día.** Ningún commit (ni funcional ni de documentación) en la ventana de 24h. La rama de trabajo no registra actividad de los agentes (Antigravity/Jules); el estancamiento funcional acumula 14 días
-.
-
-**Pull requests abiertos (sin cambios):**
-- [#25 — Add System Audit Report](https://github.com/angel123297/palacio-del-mar/pull/25) (draft, base `plan/marketplace-webhooks`, sin actividad desde 29 oct).
-- [#23 — Cleanup unused frontend code and dependencies](https://github.com/angel123297/palacio-del-mar/pull/23) (draft, base `proyecto-angular-java`, sin actividad desde 26 oct; base protegida: NO fusionar sin decisión explícita).
-
-**Fase en curso:** Fase 5 (CI/CD, Swagger, Actuator y automaciones). Fases 0-4 completadas. Sin avance medible en la rama de trabajo.
-
-**Bugs PDM-01/02/03 y tests @Disabled:** sin cambios; corregidos y activados desde el 16 oct (commit [1dbd8ee](https://github.com/angel123297/palacio-del-mar/commit/1dbd8ee9434ed6ec78af4918d1e97e7f43dc0773)).
-
-**Tests esperados en verde:** sin corridas nuevas hoy. Se mantiene la expectativa de la bitácora: suite 
-de backend post-R1-R9 (claim 594/594 según commit 945f935, cifra reportada por agentes y sin verificar por Vibe en CI) + 20 tests intensivos de Vibe activos. Sin fallos nuevos detectados en la revisión.
-
-**Riesgos / problemas detectados (persisten):**
-- ⚠️ **Divergencia de ramas:** los fixes del 14 nov (PRs #27/#28) siguen solo en `proyecto-angular-java` y no fueron re-sincr
-onizados hacia `plan/marketplace-webhooks`; la rama de trabajo lleva 14 días estancada y diverge de la rama original.
-- ⚠️ Conteo de tests (594/594) sin verificación contra el pipeline `.github/workflows/ci.yml`.
-- ⚠️ PRs draft antiguos (#25, #23) acumulan polvo; decidir cerrar o re-basificar.
-- ⚠️ Hallazgos de AUDITORIA_SEGURIDAD.md aún sin confirmar: PDM-04, PDM-05, PDM
+**Riesg
 
 ... [Content truncated]
